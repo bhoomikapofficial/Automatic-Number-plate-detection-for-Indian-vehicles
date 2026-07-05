@@ -1,0 +1,9 @@
+/.venv/
+/venv/
+__pycache__/
+*.pyc
+vehicles.db
+Automatic-Number-plate-detection-for-Indian-vehicles/static/qrcode.png
+/uploads/
+.vscode/
+.DS_Store
